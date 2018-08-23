@@ -55,3 +55,5 @@
 ### Settings Commands <img src="https://i.imgur.com/nGahtwY.png" alt="" width="50" height="50">
 ****
 > - {p}prefix - Sets the server-wide prefix. (6 character limit, use quotes if spaces needed)
+
+Thanks to this guy [FallenAngelD](https://github.com/FallenAngelD) for help with some of the icons.
