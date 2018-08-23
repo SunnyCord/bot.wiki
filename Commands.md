@@ -56,4 +56,3 @@
 ****
 > - {p}prefix - Sets the server-wide prefix. (6 character limit, use quotes if spaces needed)
 
-Thanks to this guy [FallenAngelD](https://github.com/FallenAngelD) for help with some of the icons.
