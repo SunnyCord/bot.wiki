@@ -7,8 +7,17 @@
 
 <br>
 
-### Changelog *(as of 06/10/18)*
+### Changelog *(as of 23/10/18)*
 ****
+
+> `v1.3.0E23102018` [( 97ef66 )](https://github.com/NiceAesth/Sunny/commit/97ef668cc8c189d73e5b0473ac74d0e941911542)
+> - Added osu! commands
+> - Added PP calculation
+> - Updated config example
+> - Updated requirements
+> - Updated mongoDB to have osu! username
+
+<br>
 
 
 > `v1.2.0U06102018` [( b3e41f )](https://github.com/NiceAesth/Sunny/commit/b3e41f27a720c818263b47d3f82137dc85e076ee)
