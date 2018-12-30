@@ -7,8 +7,15 @@
 
 <br>
 
-### Changelog *(as of 23/10/18)*
+
+### Changelog *(as of 30/12/18)*
 ****
+
+> `v1.3.1S301218` [( 0c0292 )](https://github.com/NiceAesth/Sunny/commit/0c0292982722324f0d8ad8baac41d467499a6d9e)
+> - Stability improvements
+> - Bugfixes
+
+<br>
 
 > `v1.3.0E23102018` [( 97ef66 )](https://github.com/NiceAesth/Sunny/commit/97ef668cc8c189d73e5b0473ac74d0e941911542)
 > - Added osu! commands
@@ -19,13 +26,12 @@
 
 <br>
 
-
-> `v1.2.0U06102018` [( b3e41f )](https://github.com/NiceAesth/Sunny/commit/b3e41f27a720c818263b47d3f82137dc85e076ee)
+> `v1.2.0U061018` [( b3e41f )](https://github.com/NiceAesth/Sunny/commit/b3e41f27a720c818263b47d3f82137dc85e076ee)
 > - Added user/server information cog
 
 <br>
 
-> `v1.1.1U06102018` [( d42399 )](https://github.com/NiceAesth/Sunny/commit/d423993c4cca02a2bc5dcb14f61919047ae9ae60)
+> `v1.1.1U061018` [( d42399 )](https://github.com/NiceAesth/Sunny/commit/d423993c4cca02a2bc5dcb14f61919047ae9ae60)
 > - Simplified the updating command. 
 > - Added shutdown command.
 
