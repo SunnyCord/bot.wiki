@@ -8,8 +8,16 @@
 <br>
 
 
-### Changelog *(as of 30/12/18)*
+### Changelog *(as of 11/02/19)*
 ****
+
+> `v1.3.2S110219` [( 505c5b )](https://github.com/NiceAesth/Sunny/commit/505c5ba11de11ed3673aad1416bc7a2f073cc0b4)
+> - Moved std PP calculations to pyttanko
+> - Implement speed rebalance and other PP changes
+> - Added ctb PP and SR calculations using catch-the-pp
+> - Removed old PP calculator
+> - Added pyttanko and aiofiles to requirements
+<br>
 
 > `v1.3.1S301218` [( 0c0292 )](https://github.com/NiceAesth/Sunny/commit/0c0292982722324f0d8ad8baac41d467499a6d9e)
 > - Stability improvements
