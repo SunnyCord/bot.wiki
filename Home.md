@@ -8,7 +8,7 @@
 <br>
 
 
-### Changelog *(as of 11/02/19)*
+### Changelog *(as of 12/03/20)*
 ****
 >
 > `v1.4.0S120320` [( ddcd60 )](https://github.com/NiceAesth/Sunny/commit/ddcd607e6c60b99f7719f1ea61bb263676d6f1f1)
