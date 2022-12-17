@@ -10,8 +10,8 @@
 ****
 > Using these commands requires special permissions! Replace `{p}` with whatever you set your prefix to
 > or one of the default prefixes.
-> - {p}prune - Deletes a specified amount of messages. (Max 100) Requires `MANAGE_MESSAGES` permission.
-> - {p}clean - Cleans the chat of the bot's messages. Requires `MANAGE_MESSAGES` permission.
+> - /prune - Deletes a specified amount of messages. (Max 100) Requires `MANAGE_MESSAGES` permission.
+> - /clean - Cleans the chat of the bot's messages. Requires `MANAGE_MESSAGES` permission.
 
 <br>
 
