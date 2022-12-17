@@ -17,7 +17,7 @@
 
 ### osu! Commands <img src="https://osu.ppy.sh/favicon.ico" alt="" width="50" height="50">
 ****
-> - /{p}osuset - Sets the osu! profile for the message author. eg. osuset Nice Aesthetics
+> - /{p}osuset - Sets the osu! profile for the message author. eg. osuset "Nice Aesthetics"
 > - /{p}osu - Shows osu! stats for a user. Aliases: ``mania, taiko, ctb``
 > - /{p}recent - Shows recent osu! plays for a user.
 > - /{p}osutop - Shows top osu! plays for a user. (5 second cooldown)
